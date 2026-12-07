@@ -204,7 +204,7 @@
 				cursor: pointer;
 				background-color: {getRowBg()};
 				color: {getRowColor()};
-				height: 28px;
+				min-height: 28px;
 				box-sizing: border-box;
 				user-select: none;
 				opacity: {isDeprecated ? 0.5 : isDraggedNode ? 0.4 : 1};
@@ -396,7 +396,7 @@
 			cursor: pointer;
 			background-color: {getRowBg()};
 			color: {getRowColor()};
-			height: 28px;
+			min-height: 28px;
 			box-sizing: border-box;
 			user-select: none;
 			opacity: {isDeprecated ? 0.5 : isDraggedNode ? 0.4 : 1};
