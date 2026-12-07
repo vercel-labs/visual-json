@@ -234,7 +234,7 @@ function FormField({
             cursor: "pointer",
             backgroundColor: rowBg,
             color: rowColor,
-            height: 28,
+            minHeight: 28,
             boxSizing: "border-box",
             userSelect: "none",
             opacity: isDeprecated ? 0.5 : isDraggedNode ? 0.4 : 1,
@@ -283,7 +283,7 @@ function FormField({
                 border: "none",
                 color: "inherit",
                 fontFamily: "var(--vj-font, monospace)",
-                fontSize: "var(--vj-input-font-size, 13px)",
+                fontSize: "var(--vj-input-font-size, var(--vj-font-size, 13px))",
                 fontWeight: 500,
                 padding: 0,
                 outline: "none",
@@ -298,7 +298,7 @@ function FormField({
                   !isRoot && !parentIsObject && !isSelected
                     ? "var(--vj-text-muted, #888888)"
                     : "inherit",
-                fontSize: "var(--vj-input-font-size, 13px)",
+                fontSize: "var(--vj-input-font-size, var(--vj-font-size, 13px))",
                 fontFamily: "var(--vj-font, monospace)",
                 fontWeight: 500,
                 flexShrink: 0,
@@ -452,7 +452,7 @@ function FormField({
         cursor: "pointer",
         backgroundColor: rowBg,
         color: rowColor,
-        height: 28,
+        minHeight: 28,
         boxSizing: "border-box",
         userSelect: "none",
         opacity: isDeprecated ? 0.5 : isDraggedNode ? 0.4 : 1,
@@ -485,7 +485,7 @@ function FormField({
             border: "none",
             color: "inherit",
             fontFamily: "var(--vj-font, monospace)",
-            fontSize: "var(--vj-input-font-size, 13px)",
+            fontSize: "var(--vj-input-font-size, var(--vj-font-size, 13px))",
             padding: 0,
             flexShrink: 0,
             outline: "none",
@@ -499,7 +499,7 @@ function FormField({
               !parentIsObject && !isSelected
                 ? "var(--vj-text-muted, #888888)"
                 : "inherit",
-            fontSize: "var(--vj-input-font-size, 13px)",
+            fontSize: "var(--vj-input-font-size, var(--vj-font-size, 13px))",
             fontFamily: "var(--vj-font, monospace)",
             flexShrink: 0,
             display: "inline-block",
@@ -543,7 +543,7 @@ function FormField({
         <span
           style={{
             color: valueColor,
-            fontSize: "var(--vj-input-font-size, 13px)",
+            fontSize: "var(--vj-input-font-size, var(--vj-font-size, 13px))",
             fontFamily: "var(--vj-font, monospace)",
             overflow: "hidden",
             textOverflow: "ellipsis",
@@ -593,7 +593,7 @@ function renderEditInput(
     background: "none",
     border: "none",
     fontFamily: "var(--vj-font, monospace)",
-    fontSize: "var(--vj-input-font-size, 13px)",
+    fontSize: "var(--vj-input-font-size, var(--vj-font-size, 13px))",
     padding: 0,
     flex: 1,
     outline: "none",
@@ -630,7 +630,7 @@ function renderEditInput(
         style={{
           color: "var(--vj-boolean, #569cd6)",
           fontFamily: "var(--vj-font, monospace)",
-          fontSize: "var(--vj-input-font-size, 13px)",
+          fontSize: "var(--vj-input-font-size, var(--vj-font-size, 13px))",
           fontStyle: "italic",
           flex: 1,
         }}

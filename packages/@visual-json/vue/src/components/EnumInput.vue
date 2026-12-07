@@ -154,7 +154,7 @@ defineExpose({ focus: () => localInputRef.value?.focus() });
         :key="s"
         :style="{
           padding: '4px 12px',
-          fontSize: '13px',
+          fontSize: 'var(--vj-font-size, 13px)',
           fontFamily: 'var(--vj-font, monospace)',
           display: 'flex',
           alignItems: 'center',

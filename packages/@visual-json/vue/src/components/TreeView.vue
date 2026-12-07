@@ -270,7 +270,7 @@ function handleKeyDown(e: KeyboardEvent) {
       backgroundColor: 'var(--vj-bg, #1e1e1e)',
       color: 'var(--vj-text, #cccccc)',
       fontFamily: 'var(--vj-font, monospace)',
-      fontSize: '13px',
+      fontSize: 'var(--vj-font-size, 13px)',
       outline: 'none',
       flex: 1,
     }"

@@ -65,7 +65,7 @@
 			border-radius: 3px;
 			color: var(--vj-text, #cccccc);
 			font-family: var(--vj-font, monospace);
-			font-size: var(--vj-input-font-size, 13px);
+			font-size: var(--vj-input-font-size, var(--vj-font-size, 13px));
 			padding: 3px 8px;
 			outline: none;
 			min-width: 0;

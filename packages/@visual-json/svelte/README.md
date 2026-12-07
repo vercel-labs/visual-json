@@ -218,5 +218,8 @@ Override CSS custom properties on a parent element:
   --vj-boolean: #569cd6;
   --vj-null: #569cd6;
   --vj-font: monospace;
+  --vj-font-size: 15px;
 }
 ```
+
+The editor text defaults to `13px`. Use `--vj-font-size` to change it.

@@ -183,7 +183,7 @@ function TreeNodeRow({
         <span
           style={{
             color: "inherit",
-            fontSize: 13,
+            fontSize: "var(--vj-font-size, 13px)",
             fontFamily: "var(--vj-font, monospace)",
             flexShrink: 0,
             fontWeight: isRoot ? 600 : 400,
@@ -195,7 +195,7 @@ function TreeNodeRow({
           <span
             style={{
               color: isSelected ? "inherit" : "var(--vj-text-muted, #888888)",
-              fontSize: 13,
+              fontSize: "var(--vj-font-size, 13px)",
               fontFamily: "var(--vj-font, monospace)",
               whiteSpace: "nowrap",
               marginLeft: "auto",
@@ -211,7 +211,7 @@ function TreeNodeRow({
                 node.type === "string"
                   ? "var(--vj-string, #ce9178)"
                   : "var(--vj-number, #b5cea8)",
-              fontSize: 13,
+              fontSize: "var(--vj-font-size, 13px)",
               fontFamily: "var(--vj-font, monospace)",
               overflow: "hidden",
               textOverflow: "ellipsis",
@@ -535,7 +535,7 @@ export function TreeView({
           backgroundColor: "var(--vj-bg, #1e1e1e)",
           color: "var(--vj-text, #cccccc)",
           fontFamily: "var(--vj-font, monospace)",
-          fontSize: 13,
+          fontSize: "var(--vj-font-size, 13px)",
           outline: "none",
           flex: 1,
         }}

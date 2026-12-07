@@ -190,7 +190,7 @@ function handleDragStart(e: DragEvent) {
     <span
       :style="{
         color: 'inherit',
-        fontSize: '13px',
+        fontSize: 'var(--vj-font-size, 13px)',
         fontFamily: 'var(--vj-font, monospace)',
         flexShrink: 0,
         fontWeight: isRoot ? 600 : 400,
@@ -203,7 +203,7 @@ function handleDragStart(e: DragEvent) {
       v-if="!isRoot && isContainer && showCounts"
       :style="{
         color: isSelected() ? 'inherit' : 'var(--vj-text-muted, #888888)',
-        fontSize: '13px',
+        fontSize: 'var(--vj-font-size, 13px)',
         fontFamily: 'var(--vj-font, monospace)',
         whiteSpace: 'nowrap',
         marginLeft: 'auto',
@@ -219,7 +219,7 @@ function handleDragStart(e: DragEvent) {
           node.type === 'string'
             ? 'var(--vj-string, #ce9178)'
             : 'var(--vj-number, #b5cea8)',
-        fontSize: '13px',
+        fontSize: 'var(--vj-font-size, 13px)',
         fontFamily: 'var(--vj-font, monospace)',
         overflow: 'hidden',
         textOverflow: 'ellipsis',

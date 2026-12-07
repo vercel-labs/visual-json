@@ -292,7 +292,7 @@
 		background-color: var(--vj-bg, #1e1e1e);
 		color: var(--vj-text, #cccccc);
 		font-family: var(--vj-font, monospace);
-		font-size: 13px;
+		font-size: var(--vj-font-size, 13px);
 		outline: none;
 		flex: 1;
 	"

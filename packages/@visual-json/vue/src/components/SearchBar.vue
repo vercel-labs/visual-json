@@ -63,7 +63,7 @@ onUnmounted(() => document.removeEventListener("keydown", handleGlobalKeyDown));
         borderRadius: '3px',
         color: 'var(--vj-text, #cccccc)',
         fontFamily: 'var(--vj-font, monospace)',
-        fontSize: 'var(--vj-input-font-size, 13px)',
+        fontSize: 'var(--vj-input-font-size, var(--vj-font-size, 13px))',
         padding: '3px 8px',
         outline: 'none',
         minWidth: 0,

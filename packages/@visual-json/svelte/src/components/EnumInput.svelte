@@ -148,7 +148,7 @@
           tabindex="-1"
           style="
 						padding: 4px 12px;
-						font-size: 13px;
+						font-size: var(--vj-font-size, 13px);
 						font-family: var(--vj-font, monospace);
 						display: flex;
 						align-items: center;

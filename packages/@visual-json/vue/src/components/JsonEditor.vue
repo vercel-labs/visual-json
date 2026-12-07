@@ -135,7 +135,7 @@ const containerStyle  = computed<CSSProperties>(() => ({
     <style>
       @media (pointer: coarse) {
         [data-vj-root] {
-          --vj-input-font-size: 16px;
+          --vj-input-font-size: max(16px, var(--vj-font-size, 13px));
         }
       }
     </style>

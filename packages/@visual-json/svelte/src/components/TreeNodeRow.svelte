@@ -211,7 +211,7 @@
   <span
     style="
 			color: inherit;
-			font-size: 13px;
+			font-size: var(--vj-font-size, 13px);
 			font-family: var(--vj-font, monospace);
 			flex-shrink: 0;
 			font-weight: {isRoot ? 600 : 400};
@@ -224,7 +224,7 @@
     <span
       style="
 				color: {isSelected() ? 'inherit' : 'var(--vj-text-muted, #888888)'};
-				font-size: 13px;
+				font-size: var(--vj-font-size, 13px);
 				font-family: var(--vj-font, monospace);
 				white-space: nowrap;
 				margin-left: auto;
@@ -240,7 +240,7 @@
 				color: {node.type === 'string'
         ? 'var(--vj-string, #ce9178)'
         : 'var(--vj-number, #b5cea8)'};
-				font-size: 13px;
+				font-size: var(--vj-font-size, 13px);
 				font-family: var(--vj-font, monospace);
 				overflow: hidden;
 				text-overflow: ellipsis;

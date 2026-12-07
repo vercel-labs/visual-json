@@ -83,7 +83,7 @@ export function JsonEditor({
     <div className={className} data-vj-root="" style={containerStyle}>
       <style
         dangerouslySetInnerHTML={{
-          __html: `@media(pointer:coarse){[data-vj-root]{--vj-input-font-size:16px}}`,
+          __html: `@media(pointer:coarse){[data-vj-root]{--vj-input-font-size:max(16px, var(--vj-font-size, 13px))}}`,
         }}
       />
       <VisualJson
