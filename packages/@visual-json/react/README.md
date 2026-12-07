@@ -189,11 +189,14 @@ All components read CSS custom properties for colors, fonts, and spacing. Overri
     "--vj-border": "#e5e5e5",
     "--vj-accent": "#2563eb",
     "--vj-font": "'Fira Code', monospace",
+    "--vj-font-size": "15px",
   }}
 />
 ```
 
-See the [default variable list](/packages/@internal/ui/src/theme.ts) for all available tokens.
+The editor text defaults to `13px`. Use `--vj-font-size` to change it.
+
+See the [default theme](/packages/@internal/ui/src/theme.ts) for color and font family defaults.
 
 ## License
 

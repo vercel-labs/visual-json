@@ -143,7 +143,7 @@ export function Breadcrumbs({ className }: BreadcrumbsProps) {
           width: "100%",
           boxSizing: "border-box",
           padding: "3px 0",
-          fontSize: "var(--vj-input-font-size, 13px)",
+          fontSize: "var(--vj-input-font-size, var(--vj-font-size, 13px))",
           fontFamily: "var(--vj-font, monospace)",
           color: "var(--vj-text-muted, #999999)",
           background: "transparent",
@@ -178,7 +178,7 @@ export function Breadcrumbs({ className }: BreadcrumbsProps) {
               onMouseEnter={() => setHighlightIndex(i)}
               style={{
                 padding: "4px 12px",
-                fontSize: 13,
+                fontSize: "var(--vj-font-size, 13px)",
                 fontFamily: "var(--vj-font, monospace)",
                 color:
                   i === highlightIndex

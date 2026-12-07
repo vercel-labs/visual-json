@@ -21,5 +21,4 @@ export const DEFAULT_CSS_VARS: Record<string, string> = {
   "--vj-input-border": "#555555",
   "--vj-error": "#f48771",
   "--vj-font": "monospace",
-  "--vj-input-font-size": "13px",
 };

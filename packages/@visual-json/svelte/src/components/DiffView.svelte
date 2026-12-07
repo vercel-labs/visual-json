@@ -69,7 +69,7 @@
 					height: 100%;
 					color: var(--vj-text-dimmer, #555555);
 					font-family: var(--vj-font, monospace);
-					font-size: 13px;
+					font-size: var(--vj-font-size, 13px);
 				"
       >
         No differences detected

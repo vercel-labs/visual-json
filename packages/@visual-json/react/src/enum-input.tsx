@@ -166,7 +166,7 @@ export function EnumInput({
               onMouseEnter={() => setHighlightIndex(i)}
               style={{
                 padding: "4px 12px",
-                fontSize: 13,
+                fontSize: "var(--vj-font-size, 13px)",
                 fontFamily: "var(--vj-font, monospace)",
                 display: "flex",
                 alignItems: "center",

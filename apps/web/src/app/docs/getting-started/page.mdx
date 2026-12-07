@@ -91,6 +91,15 @@ visual-json supports multiple ways to view and edit your data:
 - **Diff View** — Side-by-side comparison of original vs. edited JSON, with color-coded additions, removals, and changes
 - **Raw View** — Direct text editing of the underlying JSON
 
+Set `--vj-font-size` on an ancestor of the React, Vue, or Svelte editor to
+customize its text size from the default of `13px`.
+
+```css
+.my-editor {
+  --vj-font-size: 15px;
+}
+```
+
 ## VS Code Extension
 
 visual-json is also available as a VS Code extension. Open any `.json`, `.jsonc`, `.yaml`, or `.yml` file,

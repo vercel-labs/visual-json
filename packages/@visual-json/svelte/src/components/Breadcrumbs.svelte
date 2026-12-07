@@ -132,7 +132,7 @@
 			width: 100%;
 			box-sizing: border-box;
 			padding: 3px 0;
-			font-size: var(--vj-input-font-size, 13px);
+			font-size: var(--vj-input-font-size, var(--vj-font-size, 13px));
 			font-family: var(--vj-font, monospace);
 			color: var(--vj-text-muted, #999999);
 			background: transparent;
@@ -173,7 +173,7 @@
           tabindex="-1"
           style="
 						padding: 4px 12px;
-						font-size: 13px;
+						font-size: var(--vj-font-size, 13px);
 						font-family: var(--vj-font, monospace);
 						color: {i === highlightIndex
             ? 'var(--vj-text, #cccccc)'

@@ -265,7 +265,7 @@
 						border: none;
 						color: inherit;
 						font-family: var(--vj-font, monospace);
-						font-size: var(--vj-input-font-size, 13px);
+						font-size: var(--vj-input-font-size, var(--vj-font-size, 13px));
 						font-weight: 500;
 						padding: 0;
 						outline: none;
@@ -281,7 +281,7 @@
 						color: {!isRoot && !parentIsObject && !isSelected
             ? 'var(--vj-text-muted, #888888)'
             : 'inherit'};
-						font-size: var(--vj-input-font-size, 13px);
+						font-size: var(--vj-input-font-size, var(--vj-font-size, 13px));
 						font-family: var(--vj-font, monospace);
 						font-weight: 500;
 						flex-shrink: 0;
@@ -435,7 +435,7 @@
 					border: none;
 					color: inherit;
 					font-family: var(--vj-font, monospace);
-					font-size: var(--vj-input-font-size, 13px);
+					font-size: var(--vj-input-font-size, var(--vj-font-size, 13px));
 					padding: 0;
 					flex-shrink: 0;
 					outline: none;
@@ -460,7 +460,7 @@
 					color: {!parentIsObject && !isSelected
           ? 'var(--vj-text-muted, #888888)'
           : 'inherit'};
-					font-size: var(--vj-input-font-size, 13px);
+					font-size: var(--vj-input-font-size, var(--vj-font-size, 13px));
 					font-family: var(--vj-font, monospace);
 					flex-shrink: 0;
 					display: inline-block;
@@ -492,7 +492,7 @@
               background: "none",
               border: "none",
               fontFamily: "var(--vj-font, monospace)",
-              fontSize: "var(--vj-input-font-size, 13px)",
+              fontSize: "var(--vj-input-font-size, var(--vj-font-size, 13px))",
               padding: "0",
               flex: "1",
               outline: "none",
@@ -516,7 +516,7 @@
               background: "none",
               border: "none",
               fontFamily: "var(--vj-font, monospace)",
-              fontSize: "var(--vj-input-font-size, 13px)",
+              fontSize: "var(--vj-input-font-size, var(--vj-font-size, 13px))",
               padding: "0",
               flex: "1",
               outline: "none",
@@ -536,7 +536,7 @@
             style="
 							color: var(--vj-boolean, #569cd6);
 							font-family: var(--vj-font, monospace);
-							font-size: var(--vj-input-font-size, 13px);
+							font-size: var(--vj-input-font-size, var(--vj-font-size, 13px));
 							font-style: italic;
 							flex: 1;
 						"
@@ -554,7 +554,7 @@
 							background: none;
 							border: none;
 							font-family: var(--vj-font, monospace);
-							font-size: var(--vj-input-font-size, 13px);
+							font-size: var(--vj-input-font-size, var(--vj-font-size, 13px));
 							padding: 0;
 							flex: 1;
 							outline: none;
@@ -577,7 +577,7 @@
       <span
         style="
 					color: {getValueColor()};
-					font-size: var(--vj-input-font-size, 13px);
+					font-size: var(--vj-input-font-size, var(--vj-font-size, 13px));
 					font-family: var(--vj-font, monospace);
 					overflow: hidden;
 					text-overflow: ellipsis;
