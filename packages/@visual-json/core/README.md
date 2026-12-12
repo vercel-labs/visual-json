@@ -156,7 +156,7 @@ All operations return a new `TreeState` with structural sharing.
     </tr>
     <tr>
       <td><code>computeDiff(a, b)</code></td>
-      <td>Compute a structural diff between two JSON values</td>
+      <td>Compute a structural diff between two JSON values. If the root values have different types, the result is one <code>changed</code> entry at <code>/</code>.</td>
     </tr>
     <tr>
       <td><code>History</code></td>

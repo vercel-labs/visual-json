@@ -117,16 +117,16 @@ const ancestorIds = getAncestorIds(state, matches.map((m) => m.nodeId));
 
 ## Diff
 
-Compare two JSON values and get a list of changes.
+Compare two JSON values and get a list of changes. If the root values have different types, `computeDiff` returns one `changed` entry at `/`.
 
 ```ts
 import { computeDiff, getDiffPaths } from "@visual-json/core";
 
-const entries = computeDiff(originalJson, currentJson);
-// [{ path: "$.name", type: "changed", oldValue: "old", newValue: "new" }]
+const entries = computeDiff("x", 5);
+// [{ path: "/", type: "changed", oldValue: "x", newValue: 5 }]
 
 const diffPaths = getDiffPaths(entries);
-// Map<string, "added" | "removed" | "changed" | "unchanged">
+diffPaths.get("/"); // "changed"
 ```
 
 ## Validation

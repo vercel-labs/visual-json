@@ -23,31 +23,16 @@ export function computeDiff(
   if (
     original === null ||
     current === null ||
-    typeof original !== typeof current ||
+    typeof original !== "object" ||
+    typeof current !== "object" ||
     Array.isArray(original) !== Array.isArray(current)
   ) {
-    if (path) {
-      entries.push({
-        path,
-        type: "changed",
-        oldValue: original,
-        newValue: current,
-      });
-    } else {
-      diffObject(original, current, path, entries);
-    }
-    return entries;
-  }
-
-  if (typeof original !== "object") {
-    if (original !== current) {
-      entries.push({
-        path: path || "/",
-        type: "changed",
-        oldValue: original,
-        newValue: current,
-      });
-    }
+    entries.push({
+      path: path || "/",
+      type: "changed",
+      oldValue: original,
+      newValue: current,
+    });
     return entries;
   }
 
