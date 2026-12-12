@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { computeDiff, getDiffPaths } from "../diff";
+import type { JsonValue } from "../types";
 
 describe("computeDiff", () => {
   it("returns empty for identical values", () => {
@@ -14,6 +15,18 @@ describe("computeDiff", () => {
     expect(entries[0].type).toBe("changed");
     expect(entries[0].oldValue).toBe(1);
     expect(entries[0].newValue).toBe(2);
+  });
+
+  it.each<[JsonValue, JsonValue]>([
+    [[1, 2], "x"],
+    ["x", 5],
+    [null, 1],
+    [[1, 2], {}],
+    [{ a: 1 }, null],
+  ])("reports one root change from %j to %j", (oldValue, newValue) => {
+    expect(computeDiff(oldValue, newValue)).toEqual([
+      { path: "/", type: "changed", oldValue, newValue },
+    ]);
   });
 
   it("detects added object properties", () => {
